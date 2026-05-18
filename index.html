@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arihant Jain — AIML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="nav-logo">AJ_PORTFOLIO.exe</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="neural-canvas"></canvas>
+    <div class="glow-line" style="bottom:0"></div>
+
+    <div class="hero-tag">// AI/ML Engineer & Researcher</div>
+    <h1 class="hero-name">
+      ARIHANT<br>
+      <span class="line2">JAIN</span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-desc">
+        Building machines that <span>think</span>, <span>learn</span>,<br>
+        and <span>understand</span>. Passionate about<br>
+        deep learning, NLP & computer vision.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Who I<br>Am</h2>
+          <p>I'm <strong>Arihant Jain</strong>, an AIML enthusiast driven by the ambition to build intelligent systems that make a real-world impact.</p>
+          <p>My work spans <strong>machine learning research</strong>, building neural architectures, and deploying production-grade AI models. I love the intersection of math, code, and creativity.</p>
+          <p>Currently exploring <strong>large language models</strong>, generative AI, and reinforcement learning. Always learning, always building.</p>
+          <br>
+          <a href="#contact" class="btn btn-ghost" style="display:inline-block">Let's Connect →</a>
+        </div>
+        <div class="about-stats reveal" style="transition-delay:0.15s">
+          <div class="about-stats" style="display:grid;grid-template-columns:1fr 1fr;gap:1.5px;background:var(--border)">
+            <div class="stat-box">
+              <span class="stat-num">15+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">8+</span>
+              <span class="stat-label">ML Models Deployed</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-label">02 — Expertise</div>
+      <h2 class="section-title reveal">What I<br>Work With</h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <span class="skill-icon">🧠</span>
+          <div class="skill-cat">Machine Learning</div>
+          <div class="skill-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">TensorFlow</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">Keras</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:0.1s">
+          <span class="skill-icon">💬</span>
+          <div class="skill-cat">NLP & LLMs</div>
+          <div class="skill-tags">
+            <span class="tag">Transformers</span>
+            <span class="tag">HuggingFace</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">BERT</span>
+            <span class="tag">RAG</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:0.2s">
+          <span class="skill-icon">👁</span>
+          <div class="skill-cat">Computer Vision</div>
+          <div class="skill-tags">
+            <span class="tag">OpenCV</span>
+            <span class="tag">YOLO</span>
+            <span class="tag">CNNs</span>
+            <span class="tag">Stable Diffusion</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:0.05s">
+          <span class="skill-icon">⚙️</span>
+          <div class="skill-cat">MLOps & Infra</div>
+          <div class="skill-tags">
+            <span class="tag">Docker</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">MLflow</span>
+            <span class="tag">AWS</span>
+            <span class="tag">GCP</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:0.15s">
+          <span class="skill-icon">📊</span>
+          <div class="skill-cat">Data Science</div>
+          <div class="skill-tags">
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Spark</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="transition-delay:0.25s">
+          <span class="skill-icon">💻</span>
+          <div class="skill-cat">Languages</div>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Bash</span>
+            <span class="tag">Julia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label">03 — Work</div>
+      <h2 class="section-title reveal">Selected<br>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card featured reveal">
+          <div class="project-num">01 — FEATURED</div>
+          <div class="project-title">Neural Chat Assistant</div>
+          <p class="project-desc">A context-aware conversational AI built on a fine-tuned transformer architecture. Supports multi-turn dialogue, retrieval-augmented generation, and real-time streaming responses.</p>
+          <div class="project-stack">
+            <span class="tag">PyTorch</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">RAG</span>
+            <span class="tag">HuggingFace</span>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <div class="project-title">Real-Time Object Detection</div>
+          <p class="project-desc">Custom YOLOv8 pipeline with 94% mAP for industrial defect detection. Processes live video at 60 FPS on edge hardware.</p>
+          <div class="project-stack">
+            <span class="tag">YOLO</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">TensorRT</span>
+          </div>
+        </div>
+        <div class="project-card reveal" style="transition-delay:0.1s">
+          <div class="project-num">03</div>
+          <div class="project-title">Sentiment Analytics Engine</div>
+          <p class="project-desc">BERT-based multi-label sentiment classifier trained on 2M reviews. Deployed as a scalable microservice with sub-50ms latency.</p>
+          <div class="project-stack">
+            <span class="tag">BERT</span>
+            <span class="tag">Docker</span>
+            <span class="tag">AWS</span>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">04</div>
+          <div class="project-title">RL Game Agent</div>
+          <p class="project-desc">Deep Q-Network agent that masters complex environments from raw pixel input. Implemented PPO and A3C for policy optimization.</p>
+          <div class="project-stack">
+            <span class="tag">PyTorch</span>
+            <span class="tag">OpenAI Gym</span>
+            <span class="tag">PPO</span>
+          </div>
+        </div>
+        <div class="project-card reveal" style="transition-delay:0.1s">
+          <div class="project-num">05</div>
+          <div class="project-title">Image Generation Studio</div>
+          <p class="project-desc">Fine-tuned diffusion model for stylized image synthesis. Supports LoRA adapters and custom style conditioning.</p>
+          <div class="project-stack">
+            <span class="tag">Diffusers</span>
+            <span class="tag">LoRA</span>
+            <span class="tag">Gradio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="section-label" style="justify-content:center;margin-bottom:2rem">04 — Contact</div>
+      <div class="contact-big reveal">
+        LET'S<br><span>BUILD</span><br>TOGETHER
+      </div>
+      <p class="contact-sub reveal" style="transition-delay:0.1s">
+        Open to research collaborations, exciting projects,<br>
+        and conversations about the future of AI.
+      </p>
+      <div class="contact-links reveal" style="transition-delay:0.2s">
+        <a class="contact-link" href="mailto:arihant@example.com">✉ Email</a>
+        <a class="contact-link" href="#">⚡ LinkedIn</a>
+        <a class="contact-link" href="#">◈ GitHub</a>
+        <a class="contact-link" href="#">✦ Twitter / X</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 Arihant Jain</span>
+    <div class="footer-dot"></div>
+    <span>AIML Enthusiast — India</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
